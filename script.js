@@ -1,15 +1,15 @@
 const articles = [
   {
     title: "Title 1",
-    content: "1. Lorem ipsum dolor sit amet consectetur adipiscing elit. Consequuntur, nisi iure at assumenda recusandae ullam?"
+    content: "1. Здесь должен был быть текст ,но я лентяй 1.0"
   },
   {
     title: "Title 2",
-    content: "2. Another example article content. This is the second article in the list."
+    content: "2.. Здесь должен был быть текст,но я лентяй 2.0"
   },
   {
     title: "Title 3",
-    content: "3. The third article content. Click next to cycle back to the first article."
+    content: "3. Здесь должен был быть текст ,но я лентяй 3.0"
   }
 ];
 
@@ -32,4 +32,5 @@ nextButton.addEventListener('click', () => {
 backButton.addEventListener('click', () => {
   currentIndex = (currentIndex - 1 + articles.length) % articles.length;
   updateArticleContent();
+
 });
